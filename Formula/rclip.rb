@@ -5,6 +5,13 @@ class Rclip < Formula
   sha256 "c39378ab3c58b359a43f2b162e2da7cac485a8cb32e54b9978d870284815287d"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/yurijmikhalevich/homebrew-tap/releases/download/rclip-5.0.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "92d67230e6edc5872ba5ed202c1a1e5d846d36ac1b5b6530c1167279e41e085f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "a8823959ada5de4189b79b3ffb0891dad94dcb8e1cd2070dfcb9653eac84a9e1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "62ddfa86d644bfcf3922197a09b5f95d4624f18bf7946d762caca767278824c6"
+  end
+
   on_macos do
     depends_on arch: :arm64
   end
