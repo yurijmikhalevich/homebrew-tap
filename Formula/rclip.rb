@@ -6,11 +6,8 @@ class Rclip < Formula
 
   on_macos do
     depends_on arch: :arm64
-
-    on_arm do
-      url "https://github.com/yurijmikhalevich/rclip/releases/download/v5.0.0/rclip-aarch64-apple-darwin.tar.gz"
-      sha256 "c39378ab3c58b359a43f2b162e2da7cac485a8cb32e54b9978d870284815287d"
-    end
+    url "https://github.com/yurijmikhalevich/rclip/releases/download/v5.0.0/rclip-aarch64-apple-darwin.tar.gz"
+    sha256 "c39378ab3c58b359a43f2b162e2da7cac485a8cb32e54b9978d870284815287d"
   end
 
   on_linux do
