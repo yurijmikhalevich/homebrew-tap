@@ -1,11 +1,7 @@
-# The official homebrew tap for [rclip](https://github.com/yurijmikhalevich/rclip)
+# The former Homebrew tap for [rclip](https://github.com/yurijmikhalevich/rclip)
 
-## How do I install rclip from this tap?
+rclip is now in Homebrew core. Install it with:
 
-`brew install yurijmikhalevich/tap/rclip`
+`brew install rclip`
 
-Or `brew tap yurijmikhalevich/tap` and then `brew install rclip`.
-
-## Documentation
-
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+If you installed rclip from this tap, `brew update` moves it to Homebrew core. You can then remove the tap with `brew untap yurijmikhalevich/tap`.
